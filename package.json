@@ -1,0 +1,26 @@
+{
+  "name": "opsecforge-cli",
+  "version": "1.0.0",
+  "description": "Privacy-first developer tools CLI. Generate UUIDs, hashes, and more — directly in your terminal.",
+  "main": "dist/index.js",
+  "bin": {
+    "opsecforge": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --outfile=dist/index.js --external:open --format=cjs",
+    "prepublish": "npm run build"
+  },
+  "keywords": ["uuid", "hash", "security", "developer-tools", "cli", "opsecforge"],
+  "author": "OpsecForge",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "open": "^10.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.8.2"
+  }
+}
